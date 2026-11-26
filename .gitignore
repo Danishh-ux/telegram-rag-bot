@@ -1,0 +1,22 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated vector stores (rebuild with: python ingest.py)
+faiss_db/
+chroma_db/
+
+.vscode/
+.idea/
+.DS_Store
+
+# Original uncropped screenshots (cropped copies are in docs/screenshots)
+images/

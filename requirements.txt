@@ -1,0 +1,14 @@
+pyTelegramBotAPI
+python-dotenv
+langchain-classic
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pypdf
+
+# testing
+pytest
